@@ -132,8 +132,8 @@ console.log(splitString("The quick brown fox")); */
 
 //================================================================//
 
-/* 1. ForEach iterate over an array and print all elements while you can not stop it once it starts even with break or continue
-For of iterate over an array and print all elements while you can stop it once it starts with break or continue so you can controll the loop */
+/* 1. ForEach iterate over an array and print all elements while you can not stop it once it starts even with break or continue and you cannot use async and await.It will be used if i want to upload data to database and i want to make sure that all data is uploaded at the same time before moving to the next step.
+For of iterate over an array and print all elements while you can stop even if it starts with break or continue and can you use async and await with it so you can control the loop.It will be used if i want to iterate over an array and perform asynchronous operations on each element and send data one by one */
 
 /* 2. Hositing is accessing a variable before its declaration like this:
 console.log(x);
