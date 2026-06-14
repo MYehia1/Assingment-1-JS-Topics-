@@ -1,17 +1,17 @@
-/*//1.
+/* //1.
 let num = Number("123");
-num = num + 7;
+num += 7;
 console.log(num); */
 
-/*//2.
-let x = Boolean(0);
+/* //2.
+let x = 0;
 if (x) {
   console.log("Valid");
 } else {
   console.log("Invalid");
 } */
 
-/*//3.
+/* //3.
 const arr = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
 for (let i = 0; i < arr.length; i++) {
   const ele = arr[i];
@@ -21,21 +21,21 @@ for (let i = 0; i < arr.length; i++) {
   console.log(ele);
 } */
 
-/*//4.
+/* //4.
 const arr = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
 const even = arr.filter((ele) => {
   return ele % 2 === 0;
 });
 console.log(even); */
 
-/*//5.
+/* //5.
 const arr1 = [1,2,3]
 const arr2 = [4,5,6]
 const arr3 = [...arr1,...arr2]
 console.log(arr3) */
 
-/*//6.
-let day = 7;
+/* //6.
+let day = 2;
 switch (day) {
   case 1:
     console.log("Sunday");
@@ -60,7 +60,7 @@ switch (day) {
     break;
 } */
 
-/*//7.
+/* //7.
 const arr = ["a", "ab", "abc", "abcd", "abcde"];
 const strlength = arr.map((ele) => {
   return ele.length;
@@ -94,13 +94,9 @@ function formatString({name, age}) {
 }
 console.log(formatString(person)); */
 
-/*//11. 
-function sum(...data) {
-  let total = 0;
-  for (let i = 0; i < data.length; i++) {
-    total += data[i]
-  }
-  return total;
+//11.
+/* function sum(...data) {
+  return data.reduce((total, curr) => total + curr, 0);
 }
 console.log(sum(1, 2, 3, 4, 5)); */
 
@@ -116,13 +112,13 @@ message().then((result)=>{
   console.log(result);
 }) */
 
-/*//13.
+/* //13.
 function findNum(arr) {
   return Math.max(...arr);
 }
 console.log(findNum([1, 3, 7, 2, 4])); */
 
-/*//14.
+/* //14.
 function returnKey(data) {
   return Object.keys(data);
 }
